@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "890420561378",
+    "project_id": "teja-2655a",
+    "storage_bucket": "teja-2655a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:890420561378:android:4893ade111fac233a0e5bb",
+        "android_client_info": {
+          "package_name": "com.example.dailymilk_admin"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAiZuipTshjpV9X3dMbnVhi7W5CQ-5XjFU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:890420561378:android:ae4cfa88169e9538a0e5bb",
+        "android_client_info": {
+          "package_name": "com.example.dailymilk_agent"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAiZuipTshjpV9X3dMbnVhi7W5CQ-5XjFU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:890420561378:android:af5dbbfe12f24b37a0e5bb",
+        "android_client_info": {
+          "package_name": "com.example.teja"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAiZuipTshjpV9X3dMbnVhi7W5CQ-5XjFU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
